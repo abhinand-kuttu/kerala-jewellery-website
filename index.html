@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <!-- Primary SEO & Concept Meta Tags -->
+  <title>Aurelia Gold & Diamonds | Luxury Jewellery Brand Concept & Portfolio Showcase</title>
+  <meta name="description" content="A high-end luxury jewellery e-commerce design concept and web development portfolio project featuring interactive gold-rate UI, responsive catalogue, and WhatsApp enquiry integration." />
+  <meta name="keywords" content="Jewellery web design, luxury portfolio concept, Kerala gold showroom website, gold rate UI component, responsive jewellery catalogue" />
+  <meta name="author" content="Web Design Portfolio" />
+
+  <!-- SVG Favicon Data URI -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%230F231C' stroke='%23C5A059' stroke-width='4'/><text x='50' y='65' font-size='50' font-family='serif' font-weight='bold' fill='%23C5A059' text-anchor='middle'>A</text></svg>">
+
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aurelia Gold & Diamonds | Luxury Jewellery Portfolio Showcase" />
+  <meta property="og:description" content="High-end editorial jewellery website design concept with interactive gold rate UI and responsive catalogue." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- JSON-LD Local Business Structured Data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "JewelryStore",
+    "name": "Aurelia Gold & Diamonds",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80",
+    "description": "Authentic 916 BIS hallmarked gold jewellery and traditional Kerala bridal collections design concept.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Opposite Town Hall, M.G. Road",
+      "addressLocality": "Thrissur",
+      "addressRegion": "Kerala",
+      "postalCode": "680001",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 10.5276,
+      "longitude": 76.2144
+    },
+    "url": "https://aureliajewellers.com",
+    "telephone": "+919876543210",
+    "priceRange": "₹₹₹"
+  }
+  </script>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+
+  <!-- Google Fonts for Editorial Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FAF8F5; /* Warm Ivory / Off-White */
+      color: #1A1A1A; /* Soft Charcoal Black */
+      opacity: 0;
+      animation: pageFadeIn 0.5s ease-out forwards;
+    }
+
+    @keyframes pageFadeIn {
+      to { opacity: 1; }
+    }
+
+    .font-serif-editorial {
+      font-family: 'Cormorant Garamond', serif;
+    }
+
+    .bg-emerald-luxury {
+      background-color: #0F231C; /* Deep Royal Emerald */
+    }
+
+    .bg-beige-subtle {
+      background-color: #F4EFEA; /* Warm Soft Beige */
+    }
+
+    .text-gold-champagne {
+      color: #C5A059; /* Champagne Gold Accent */
+    }
+
+    .bg-gold-champagne {
+      background-color: #C5A059;
+    }
+
+    .border-gold-subtle {
+      border-color: rgba(197, 160, 89, 0.35);
+    }
+
+    .backdrop-blur-md {
+      backdrop-filter: blur(12px);
+    }
+    
+    /* Touch swipe category bar styling */
+    .scrollbar-none::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-none {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Scroll Reveal Animation */
+    .scroll-reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: opacity, transform;
+    }
+    .scroll-reveal.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Luxury Hover Shadow & Border Glow */
+    .hover-gold-glow:hover {
+      box-shadow: 0 12px 30px -10px rgba(197, 160, 89, 0.25);
+    }
+
+    /* Accessibility Focus States */
+    a:focus-visible, button:focus-visible, input:focus-visible {
+      outline: 2px solid #C5A059;
+      outline-offset: 2px;
+    }
+
+    /* Reduced Motion Override */
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      body { opacity: 1 !important; }
+      .scroll-reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body class="antialiased text-[#1A1A1A] bg-[#FAF8F5] max-w-full overflow-x-hidden">
+
+  <!-- PORTFOLIO DEMO BANNER (Top Subtle Tagline) -->
+  <div class="bg-[#0A1A14] text-[#C5A059] text-[11px] sm:text-xs py-2 px-4 text-center border-b border-[#C5A059]/30 font-medium tracking-wide">
+    <span>✨ <strong>WEB DESIGN PORTFOLIO SHOWCASE</strong> — Fictional Jewellery Brand Concept & UI Demonstration</span>
+  </div>
+
+  <!-- 1. HEADER (Sticky Luxury Navigation Bar) -->
+  <header class="sticky top-0 z-50 bg-[#FAF8F5]/90 backdrop-blur-md border-b border-gray-200/70 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 sm:h-20">
+        
+        <!-- Brand Logo & Fictional Identity -->
+        <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group" aria-label="Aurelia Gold & Diamonds Homepage">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-emerald-luxury border border-[#C5A059] flex items-center justify-center text-gold-champagne font-serif-editorial text-lg sm:text-xl font-bold group-hover:scale-105 transition-transform shadow-sm">
+            A
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif-editorial text-xl sm:text-2xl tracking-wider text-[#0F231C] font-bold leading-none">AURELIA</span>
+            <span class="text-[9px] sm:text-[10px] tracking-[0.22em] text-[#C5A059] uppercase font-semibold mt-0.5 sm:mt-1">GOLD & DIAMONDS</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center space-x-7 lg:space-x-8 text-xs font-semibold uppercase tracking-wider text-gray-700" aria-label="Main Navigation">
+          <a href="#hero" class="hover:text-[#C5A059] transition-colors">Home</a>
+          <a href="#gold-rate" class="hover:text-[#C5A059] transition-colors">Gold Rate UI</a>
+          <a href="#collections" class="hover:text-[#C5A059] transition-colors">Categories</a>
+          <a href="#featured" class="hover:text-[#C5A059] transition-colors">Catalogue</a>
+          <a href="#about" class="hover:text-[#C5A059] transition-colors">Brand Story</a>
+          <a href="#why-us" class="hover:text-[#C5A059] transition-colors">Why Choose Us</a>
+          <a href="#contact" class="hover:text-[#C5A059] transition-colors">Showroom</a>
+        </nav>
+
+        <!-- Header Action Button (Desktop) -->
+        <div class="hidden sm:flex items-center gap-3">
+          <a href="https://wa.me/919876543210?text=Hello,%20I'm%20exploring%20the%20Aurelia%20Jewellery%20Portfolio%20Concept%20website." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#25D366] text-white text-xs font-semibold px-5 py-2.5 rounded-full hover:bg-[#1ebd59] shadow-sm transition-all hover:scale-[1.02] active:scale-95 min-h-[44px]">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            WhatsApp Demo
+          </a>
+        </div>
+
+        <!-- Mobile Drawer Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Navigation Drawer" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2.5 text-gray-700 hover:text-black rounded-lg min-w-[44px] min-h-[44px] flex items-center justify-center active:scale-95 transition-transform">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-5 pt-3 pb-6 space-y-3 text-sm font-medium shadow-lg transition-all duration-200">
+      <a href="#hero" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Home</a>
+      <a href="#gold-rate" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Today's Gold Rate (UI Demo)</a>
+      <a href="#collections" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Categories</a>
+      <a href="#featured" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Product Catalogue</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Brand Story</a>
+      <a href="#why-us" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059] border-b border-gray-100">Why Choose Us</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-2.5 text-gray-800 hover:text-[#C5A059]">Showroom Concept</a>
+      <div class="pt-2">
+        <a href="https://wa.me/919876543210?text=Hello,%20I'm%20exploring%20the%20Aurelia%20Jewellery%20Portfolio%20Concept%20website." target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] text-white text-xs font-bold py-3 rounded-xl text-center flex items-center justify-center gap-2 active:scale-95 transition-transform min-h-[44px]">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          Enquire on WhatsApp (Demo)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO (Luxury Editorial Hero Section) -->
+    <section id="hero" class="relative overflow-hidden py-12 sm:py-20 lg:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Headline & Editorial Narrative -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            
+            <!-- Concept Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C5A059]/10 border border-[#C5A059]/30 text-[#8C6D2D] text-[11px] sm:text-xs font-semibold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              Kerala Gold Rate UI Demo: <strong id="hero-rate-ticker">₹6,850/g (22K)</strong>
+            </div>
+
+            <h1 class="font-serif-editorial text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0F231C] leading-[1.18] tracking-tight">
+              Crafted for Generations.<br/>
+              <span class="italic text-[#C5A059] font-normal">Cherished for a Lifetime.</span>
+            </h1>
+
+            <p class="text-sm sm:text-base lg:text-lg text-gray-600 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light">
+              Discover authentic 916 BIS hallmarked gold, traditional Kerala bridal heirlooms, and lightweight everyday pieces—crafted with purity and timeless grace.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="pt-3 flex flex-col sm:flex-row justify-center lg:justify-start gap-3 sm:gap-4">
+              <a href="#collections" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-emerald-luxury hover:bg-[#18362B] text-gold-champagne border border-[#C5A059] font-semibold px-8 py-4 rounded-xl shadow-md transition-all hover:-translate-y-0.5 active:scale-95 min-h-[48px]">
+                <span>Explore Collection</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+              </a>
+              <a href="#gold-rate" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 font-semibold px-8 py-4 rounded-xl shadow-sm transition-all hover:-translate-y-0.5 active:scale-95 min-h-[48px]">
+                <span>View Today's Gold Rate</span>
+              </a>
+            </div>
+
+            <!-- Editorial Trust Badges -->
+            <div class="pt-6 border-t border-gray-200/70 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
+              <div>
+                <p class="font-serif-editorial text-xl sm:text-2xl font-bold text-[#0F231C]">100%</p>
+                <p class="text-[10px] text-gray-500 uppercase tracking-wider">BIS 916 Hallmarked</p>
+              </div>
+              <div>
+                <p class="font-serif-editorial text-xl sm:text-2xl font-bold text-[#0F231C]">40+ Yrs</p>
+                <p class="text-[10px] text-gray-500 uppercase tracking-wider">Heritage Trust</p>
+              </div>
+              <div>
+                <p class="font-serif-editorial text-xl sm:text-2xl font-bold text-[#0F231C]">0%</p>
+                <p class="text-[10px] text-gray-500 uppercase tracking-wider">Hidden Charges</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- High-Impact Editorial Image Card -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-sm sm:max-w-md lg:max-w-none">
+              <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-[#C5A059] to-[#0F231C] opacity-25 blur-xl"></div>
+              
+              <div class="relative bg-white rounded-3xl p-3.5 sm:p-4 shadow-2xl border border-gray-100">
+                <div class="h-80 sm:h-[420px] rounded-2xl overflow-hidden relative bg-gray-900 group">
+                  <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80" alt="Traditional Kerala Kasu Mala Gold Collection" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" loading="lazy"/>
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6 sm:p-8">
+                    <div class="space-y-1">
+                      <span class="text-gold-champagne text-[10px] sm:text-xs font-semibold uppercase tracking-widest">Heritage Creation</span>
+                      <p class="font-serif-editorial text-2xl sm:text-3xl text-white font-bold">Traditional Kasu Mala</p>
+                      <p class="text-xs text-gray-300 font-light">Authentic 916 gold Lakshmi coin heirloom necklace</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TODAY'S GOLD RATE (Realistic UI Demonstration with Clear Demo Data Labeling) -->
+    <section id="gold-rate" class="py-14 sm:py-20 bg-white border-y border-gray-200/80 scroll-reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="bg-gradient-to-b from-[#0F231C] to-[#142B23] rounded-3xl p-6 sm:p-12 text-white border-2 border-[#C5A059] shadow-2xl relative overflow-hidden space-y-6">
+          
+          <!-- Header Info -->
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-4 border-b border-emerald-800/80">
+            <div>
+              <div class="flex items-center gap-2 mb-1.5">
+                <span id="rate-status-badge" class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold bg-[#C5A059]/20 text-gold-champagne border border-[#C5A059]/40">
+                  <span class="w-2 h-2 rounded-full bg-[#C5A059] animate-pulse"></span>
+                  <span id="feed-status-text">DEMO DATA • UPDATED TODAY</span>
+                </span>
+              </div>
+              <h2 class="font-serif-editorial text-2xl sm:text-4xl font-bold text-white">Today's Gold Rate</h2>
+              <p class="text-xs text-gray-300 mt-1 max-w-xl font-light leading-relaxed">
+                Interactive UI component demonstrating daily market gold rate displays for Kerala jewellery showrooms.
+              </p>
+            </div>
+            <div class="text-left md:text-right space-y-1">
+              <p id="display-date" class="text-xs text-gold-champagne font-semibold">Today's Date: Sunday, 30 August 2026</p>
+              <p id="display-timestamp" class="text-xs text-gray-300">Last updated today at 9:30 AM IST</p>
+            </div>
+          </div>
+
+          <!-- Gold Rates Display Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            
+            <!-- 22K Gold Rate Card -->
+            <div class="bg-[#18362B] p-5 sm:p-6 rounded-2xl border border-[#C5A059]/40 space-y-2 relative hover-gold-glow transition-all">
+              <p class="text-[11px] sm:text-xs text-gold-champagne font-semibold uppercase tracking-wider">22K GOLD (916 BIS Hallmark)</p>
+              <div class="flex items-baseline gap-2">
+                <span id="rate-22k-val" class="text-3xl sm:text-5xl font-bold text-white">₹6,850</span>
+                <span class="text-xs sm:text-sm text-gray-300 font-normal">/ gram</span>
+              </div>
+              <p class="text-[11px] text-gray-400">Standard benchmark for Kerala bridal & traditional ornaments</p>
+            </div>
+
+            <!-- 24K Gold Rate Card -->
+            <div class="bg-[#18362B] p-5 sm:p-6 rounded-2xl border border-[#C5A059]/40 space-y-2 relative hover-gold-glow transition-all">
+              <p class="text-[11px] sm:text-xs text-gold-champagne font-semibold uppercase tracking-wider">24K GOLD (999 Pure Gold)</p>
+              <div class="flex items-baseline gap-2">
+                <span id="rate-24k-val" class="text-3xl sm:text-5xl font-bold text-white">₹7,470</span>
+                <span class="text-xs sm:text-sm text-gray-300 font-normal">/ gram</span>
+              </div>
+              <p class="text-[11px] text-gray-400">Pure gold benchmark for coins & bullion</p>
+            </div>
+
+          </div>
+
+          <!-- Mandatory Pricing Disclaimer -->
+          <div class="bg-[#0A1A14] p-4 sm:p-5 rounded-2xl border border-gold-subtle text-[11px] sm:text-xs text-gray-300 space-y-1">
+            <div class="flex items-center gap-2 text-gold-champagne font-semibold">
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <span>Pricing Notice & Disclaimer</span>
+            </div>
+            <p class="leading-relaxed">
+              Gold rates shown above are demo sample values for portfolio demonstration. In actual showroom operations, final jewellery pricing includes making charges, wastage, GST, and stone charges.
+            </p>
+          </div>
+
+          <!-- Interactive Control Link -->
+          <div class="pt-2 flex justify-between items-center text-[10px] sm:text-[11px] text-gray-400">
+            <span>Interactive Portfolio UI Demonstration</span>
+            <button onclick="openOwnerPanel()" class="text-gold-champagne hover:underline flex items-center gap-1 font-medium min-h-[44px] active:scale-95 transition-transform">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+              Test Admin Rate Modal
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 4. COLLECTIONS (Visual Category Cards) -->
+    <section id="collections" class="py-14 sm:py-20 bg-[#F4EFEA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-12 space-y-2 scroll-reveal">
+          <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Our Catalogue</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#0F231C]">Explore Jewellery Categories</h2>
+          <p class="text-xs sm:text-sm text-gray-600 font-light">Curated selection of traditional Kerala heirlooms & contemporary daily wear.</p>
+        </div>
+
+        <!-- 6 Category Highlight Cards Grid -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-6 scroll-reveal">
+          
+          <!-- Category Card 1: Rings -->
+          <div onclick="filterCategory('rings')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=500&q=80" alt="Gold Rings Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Rings</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Solitaire & Daily Wear</p>
+          </div>
+
+          <!-- Category Card 2: Chains -->
+          <div onclick="filterCategory('chains')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1611591475140-7e4f3a746522?auto=format&fit=crop&w=500&q=80" alt="Gold Chains Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Chains</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Rope & Figaro Chains</p>
+          </div>
+
+          <!-- Category Card 3: Necklaces -->
+          <div onclick="filterCategory('necklaces')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=500&q=80" alt="Gold Necklaces Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Necklaces</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Kasu Mala & Chokers</p>
+          </div>
+
+          <!-- Category Card 4: Earrings -->
+          <div onclick="filterCategory('earrings')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=500&q=80" alt="Gold Earrings Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Earrings</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Jimikkis & Studs</p>
+          </div>
+
+          <!-- Category Card 5: Bangles -->
+          <div onclick="filterCategory('bangles')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=500&q=80" alt="Gold Bangles Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Bangles</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Kadas & Nagapadam</p>
+          </div>
+
+          <!-- Category Card 6: Bridal -->
+          <div onclick="filterCategory('bridal')" class="cursor-pointer bg-white p-3.5 rounded-2xl border border-gray-200/80 text-center hover:shadow-md transition-all group">
+            <div class="h-28 rounded-xl overflow-hidden mb-2.5 bg-gray-100">
+              <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=500&q=80" alt="Bridal Jewellery Category" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy"/>
+            </div>
+            <h3 class="font-serif-editorial font-bold text-base text-[#0F231C]">Bridal</h3>
+            <p class="text-[10px] text-gray-500 mt-0.5">Grand Wedding Sets</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 5. FEATURED JEWELLERY CATALOGUE (Responsive Product Grid) -->
+    <section id="featured" class="py-14 sm:py-20 bg-white border-t border-gray-200/80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10 space-y-2 scroll-reveal">
+          <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Featured Portfolio Items</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#0F231C]">Product Catalogue Showcase</h2>
+          <p class="text-xs sm:text-sm text-gray-600 font-light">Interactive cards with category filtering, modal detail views, and WhatsApp enquiry integration.</p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="flex items-center justify-start md:justify-center gap-2 overflow-x-auto pb-4 mb-8 sm:mb-12 scrollbar-none snap-x scroll-reveal">
+          <button onclick="filterCategory('all')" data-cat="all" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-emerald-luxury text-gold-champagne border border-[#C5A059]/40 shadow-sm transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            All Ornaments
+          </button>
+          <button onclick="filterCategory('rings')" data-cat="rings" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Rings
+          </button>
+          <button onclick="filterCategory('chains')" data-cat="chains" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Chains
+          </button>
+          <button onclick="filterCategory('necklaces')" data-cat="necklaces" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Necklaces
+          </button>
+          <button onclick="filterCategory('earrings')" data-cat="earrings" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Earrings
+          </button>
+          <button onclick="filterCategory('bangles')" data-cat="bangles" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Bangles
+          </button>
+          <button onclick="filterCategory('bridal')" data-cat="bridal" class="cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95">
+            Bridal
+          </button>
+        </div>
+
+        <!-- Responsive Product Grid: 2-col (mobile), 3-col (tablet), 4-col (desktop) -->
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-6 lg:gap-8" id="product-gallery-grid">
+          
+          <!-- Product Card 1: Kasu Mala -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="necklaces bridal">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80" alt="Traditional Kasu Mala Gold Necklace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">22K 916 BIS</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Necklaces</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Traditional Kasu Mala</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Classic Kerala Lakshmi coin necklace intricately hand-engraved in 916 gold.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Traditional Kasu Mala', 'Necklaces & Bridal', '22K 916 BIS Hallmarked Gold', 'Classic Kerala Lakshmi coin necklace intricately hand-engraved in 916 hallmarked gold, capturing royal South Indian heritage.', 'Available in 2 Pavan (16g), 3 Pavan (24g), and 5 Pavan (40g)', 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Traditional%20Kasu%20Mala.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 2: Palakka Choker -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="necklaces bridal">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80" alt="Palakka Leaf Choker Gold Necklace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">22K 916 BIS</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Necklaces</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Palakka Leaf Choker</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Authentic Kerala green leaf glass choker set with gold highlights.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Palakka Leaf Choker Set', 'Necklaces', '22K 916 BIS Hallmarked Gold', 'Authentic Kerala green leaf glass choker paired with matching earrings for traditional festive occasions.', 'Available weight: 2 Pavan (16g) & 3 Pavan (24g)', 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Palakka%20Leaf%20Choker%20Set.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 3: Jimikki Jhumka -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="earrings">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=600&q=80" alt="Jimikki Jhumka Gold Earrings" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">22K 916 BIS</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Earrings</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Jimikki Jhumka</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Iconic South Indian bell earrings decorated with gold beads.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Heritage Jimikki Jhumka', 'Earrings', '22K 916 BIS Hallmarked Gold', 'Iconic bell-shaped earrings adorned with delicate gold beads and natural seed pearls.', 'Available weight: 1 Pavan (8g) & 1.5 Pavan (12g)', 'https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Heritage%20Jimikki%20Jhumka.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 4: Antique Haram -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="bridal necklaces">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=600&q=80" alt="Antique Bridal Haram Necklace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">Bridal Special</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Bridal Jewellery</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Antique Bridal Haram</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Grand multi-layered temple haram for royal Kerala weddings.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Antique Gold Bridal Haram', 'Bridal Jewellery', '22K 916 BIS Hallmarked Gold', 'Grand multi-layered temple haram designed to anchor royal Kerala wedding trousseaus.', 'Custom packages: 5 Pavan (40g) to 10 Pavan (80g)', 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Antique%20Gold%20Bridal%20Haram.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 5: Gold Bangles -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="bangles bridal">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80" alt="Handcrafted Gold Bangles Pair" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">22K 916 BIS</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Bangles</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Gold Bangle Pair</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Broad traditional wedding kadas with carved temple motifs.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Handcrafted Gold Bangle Pair', 'Bangles', '22K 916 BIS Hallmarked Gold', 'Broad traditional wedding kadas featuring hand-carved floral temple motifs.', 'Available Sizes: 2-4, 2-6, 2-8 | Weight: 2 Pavan (16g) pair', 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Handcrafted%20Gold%20Bangle%20Pair.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 6: Gold Ring -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="rings">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80" alt="Daily Wear Gold Ring" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">Everyday Gold</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Rings</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Daily Wear Gold Ring</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Lightweight modern gold ring designed for everyday comfort.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Minimalist Daily Wear Ring', 'Rings', '22K 916 BIS Hallmarked Gold', 'Lightweight modern gold ring with smooth edges for effortless everyday elegance.', 'Available Ring Sizes: 10, 12, 14, 16, 18 | Weight: 2.5 grams', 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Minimalist%20Daily%20Wear%20Ring.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 7: Figaro Chain -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="chains">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1611591475140-7e4f3a746522?auto=format&fit=crop&w=600&q=80" alt="Royal Figaro Gold Chain" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">22K 916 BIS</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Chains</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Royal Figaro Gold Chain</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Hand-linked 916 gold chain featuring classic link geometry.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Royal Figaro Gold Chain', 'Chains', '22K 916 BIS Hallmarked Gold', 'Hand-linked 916 gold chain featuring classic link geometry for durable daily wear.', 'Lengths: 18 inch, 20 inch, 24 inch | Weight: 1.5 Pavan (12g) & 2 Pavan (16g)', 'https://images.unsplash.com/photo-1611591475140-7e4f3a746522?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Royal%20Figaro%20Gold%20Chain.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Product Card 8: Solitaire Ring -->
+          <article class="product-item-card scroll-reveal bg-white rounded-2xl overflow-hidden border border-gray-200/80 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group flex flex-col justify-between h-full" data-category="rings bridal">
+            <div>
+              <div class="h-44 sm:h-64 bg-gray-50 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80" alt="Heritage Solitaire Gold Ring Band" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out" loading="lazy"/>
+                <span class="absolute top-2 left-2 bg-emerald-luxury text-gold-champagne text-[9px] sm:text-[10px] font-bold px-2.5 py-0.5 rounded">Solitaire</span>
+              </div>
+              <div class="p-3 sm:p-5 space-y-1">
+                <span class="text-[9px] sm:text-[10px] text-[#C5A059] font-bold uppercase tracking-wider">Rings</span>
+                <h3 class="font-serif-editorial text-sm sm:text-xl font-bold text-[#0F231C] leading-snug">Solitaire Gold Band</h3>
+                <p class="text-[10px] sm:text-xs text-gray-600 font-light line-clamp-2">Elegant solitaire ring set in polished 18K yellow gold.</p>
+              </div>
+            </div>
+            <div class="p-3 sm:p-5 pt-0 space-y-1.5 sm:space-y-2">
+              <button onclick="openProductDetail('Heritage Solitaire Gold Ring', 'Rings & Bridal', '18K Gold & Certified Solitaire', 'Elegant solitaire engagement ring set in polished 18K yellow gold band.', 'Available Sizes: 12, 14, 16 | Diamond Weight: 0.50 Carat VVS1', 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=800&q=80')" class="w-full bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                View Details
+              </button>
+              <a href="https://wa.me/919876543210?text=Hi,%20I'm%20interested%20in%20Heritage%20Solitaire%20Gold%20Ring.%20Could%20you%20please%20provide%20more%20details?" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-[10px] sm:text-xs font-semibold py-2 sm:py-2.5 rounded-xl text-center flex items-center justify-center gap-1 transition-colors min-h-[38px] sm:min-h-[44px] active:scale-95">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                Enquire on WhatsApp
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 6. ABOUT / BRAND STORY (Editorial Quality Layout) -->
+    <section id="about" class="py-14 sm:py-20 bg-[#FAF8F5] border-t border-gray-200/80 scroll-reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          
+          <div class="space-y-6">
+            <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Brand Narrative</span>
+            <h2 class="font-serif-editorial text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0F231C] leading-snug">
+              A Legacy of Purity & Family Trust
+            </h2>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed font-light">
+              For decades, our concept showroom has stood for uncompromising purity across Kerala. From a daughter's first pair of gold earrings to grand wedding trousseaus passed down through generations, we treat every family with warmth and integrity.
+            </p>
+            <p class="text-gray-600 text-sm leading-relaxed font-light">
+              We believe gold is not just an ornament—it is a cherished blessing and a lasting promise. Every piece in our collection is stamped with 100% BIS 916 Hallmark purity, hand-finished by master artisans, and priced with complete transparency.
+            </p>
+            
+            <!-- Core Pillars Grid -->
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-sm">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#0F231C]">Trust</h4>
+                <p class="text-xs text-gray-500 mt-1">Uncompromising 916 purity certification on every gram.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-gray-200/80 shadow-sm">
+                <h4 class="font-serif-editorial text-lg font-bold text-[#0F231C]">Quality</h4>
+                <p class="text-xs text-gray-500 mt-1">Flawless craftsmanship & transparent billing structure.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-emerald-luxury h-80 sm:h-[460px] flex items-center justify-center p-6 sm:p-10 text-center text-white">
+            <div class="absolute inset-0 bg-cover bg-center opacity-40" style="background-image: url('https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80');"></div>
+            <div class="relative z-10 space-y-4 max-w-md">
+              <p class="font-serif-editorial text-2xl sm:text-3xl italic leading-relaxed">"Gold is more than an ornament—it is a blessing passed down through generations."</p>
+              <span class="inline-block px-4 py-1.5 bg-[#C5A059] text-black text-[10px] font-bold uppercase tracking-widest rounded-full">Kerala Heritage Jewellers</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. WHY CHOOSE US (4 Feature Cards) -->
+    <section id="why-us" class="py-14 sm:py-20 bg-[#F4EFEA] border-t border-gray-200/80 scroll-reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-16 space-y-3">
+          <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Purity & Assurance</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#0F231C]">Why Choose Aurelia</h2>
+          <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
+            Four decades of commitment to gold purity, transparent pricing, and personalized customer care.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="bg-white p-6 rounded-3xl border border-gray-200/80 shadow-sm space-y-3 hover:-translate-y-1 transition-transform duration-300">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-luxury text-gold-champagne flex items-center justify-center font-serif-editorial font-bold text-xl">
+              ✓
+            </div>
+            <h4 class="font-serif-editorial text-xl font-bold text-[#0F231C]">Quality Craftsmanship</h4>
+            <p class="text-xs text-gray-600 font-light leading-relaxed">Every piece is certified with government-approved BIS 916 hallmarking for guaranteed purity.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-3xl border border-gray-200/80 shadow-sm space-y-3 hover:-translate-y-1 transition-transform duration-300">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-luxury text-gold-champagne flex items-center justify-center font-serif-editorial font-bold text-xl">
+              🤝
+            </div>
+            <h4 class="font-serif-editorial text-xl font-bold text-[#0F231C]">Trusted Service</h4>
+            <p class="text-xs text-gray-600 font-light leading-relaxed">Transparent pricing with clear breakdown of raw rate, making charges, and applicable taxes.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-3xl border border-gray-200/80 shadow-sm space-y-3 hover:-translate-y-1 transition-transform duration-300">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-luxury text-gold-champagne flex items-center justify-center font-serif-editorial font-bold text-xl">
+              👑
+            </div>
+            <h4 class="font-serif-editorial text-xl font-bold text-[#0F231C]">Elegant Collections</h4>
+            <p class="text-xs text-gray-600 font-light leading-relaxed">Curated traditional Kerala bridal heirlooms and lightweight daily wear gold ornaments.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-3xl border border-gray-200/80 shadow-sm space-y-3 hover:-translate-y-1 transition-transform duration-300">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-luxury text-gold-champagne flex items-center justify-center font-serif-editorial font-bold text-xl">
+              ☕
+            </div>
+            <h4 class="font-serif-editorial text-xl font-bold text-[#0F231C]">Personalised Assistance</h4>
+            <p class="text-xs text-gray-600 font-light leading-relaxed">Dedicated showroom consultants to guide your family through custom bridal choices.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 8. SHOWROOM CTA -->
+    <section id="visit-showroom" class="py-12 sm:py-16 bg-emerald-luxury border-t border-[#1D3B30] text-white scroll-reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl space-y-5">
+        <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Personal Consultation</span>
+        <h2 class="font-serif-editorial text-3xl sm:text-5xl font-bold">Find Your Perfect Piece</h2>
+        <p class="text-xs sm:text-sm text-gray-300 font-light leading-relaxed max-w-xl mx-auto">
+          Experience authentic 916 hallmarked gold collections in person. Our jewellery specialists in Thrissur are ready to welcome you with tea and personalized bridal consultations.
+        </p>
+
+        <div class="pt-2 flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-md mx-auto">
+          <a href="https://wa.me/919876543210?text=Hello%20Aurelia%20Jewellers,%20I%20would%20like%20to%20plan%20a%20visit%20to%20your%20showroom." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white font-bold text-xs px-8 py-3.5 rounded-xl shadow-sm min-h-[48px] active:scale-95 transition-transform">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            WhatsApp Us
+          </a>
+          <a href="https://maps.google.com/?q=Thrissur+Kerala" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#C5A059] hover:bg-[#b08d47] text-black font-bold text-xs px-8 py-3.5 rounded-xl shadow-md min-h-[48px] active:scale-95 transition-transform">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Visit Showroom
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT & SHOWROOM LOCATION (Concept Presentation) -->
+    <section id="contact" class="py-14 sm:py-20 bg-white border-t border-gray-200/80 scroll-reveal">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-16 space-y-3">
+          <span class="text-[#C5A059] text-xs font-bold uppercase tracking-widest">Showroom Location</span>
+          <h2 class="font-serif-editorial text-3xl sm:text-4xl font-bold text-[#0F231C]">Contact & Location Concept</h2>
+          <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
+            Demonstration layout for jewellery showroom address, hours, direct call dialer, and Google Maps integration.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          
+          <!-- Contact Card -->
+          <div class="bg-[#F4EFEA] p-6 sm:p-8 rounded-3xl border border-gray-200/80 space-y-6 flex flex-col justify-between">
+            <div class="space-y-5 sm:space-y-6">
+              
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-full bg-emerald-luxury text-gold-champagne flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#0F231C]">Aurelia Gold & Diamonds</h4>
+                  <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+                    Opposite Town Hall, M.G. Road,<br/>
+                    Thrissur, Kerala — 680001
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 pt-4 border-t border-gray-300/60">
+                <div class="w-10 h-10 rounded-full bg-emerald-luxury text-gold-champagne flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#0F231C]">Opening Hours</h4>
+                  <p class="text-xs text-gray-600 mt-1">Monday – Saturday: 9:30 AM – 8:00 PM</p>
+                  <p class="text-xs text-gray-600">Sunday: 10:00 AM – 6:00 PM</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4 pt-4 border-t border-gray-300/60">
+                <div class="w-10 h-10 rounded-full bg-emerald-luxury text-gold-champagne flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-bold text-sm text-[#0F231C]">Direct Phone & WhatsApp</h4>
+                  <p class="text-xs text-gray-600 mt-1">Phone: +91 98765 43210 (Demo)</p>
+                  <p class="text-xs text-gray-600">WhatsApp: +91 98765 43210 (Demo)</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-2.5 pt-6 border-t border-gray-300/60">
+              <a href="tel:+919876543210" class="flex-1 bg-emerald-luxury hover:bg-[#18362B] text-gold-champagne border border-[#C5A059]/40 text-xs font-bold py-3 px-3 rounded-xl text-center shadow-sm flex items-center justify-center gap-1.5 min-h-[44px] active:scale-95 transition-transform">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                Call Dialer
+              </a>
+              
+              <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="flex-1 bg-[#25D366] hover:bg-[#1ebd59] text-white text-xs font-bold py-3 px-3 rounded-xl text-center shadow-sm flex items-center justify-center gap-1.5 min-h-[44px] active:scale-95 transition-transform">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                WhatsApp
+              </a>
+
+              <a href="https://maps.google.com/?q=Thrissur+Kerala" target="_blank" rel="noopener noreferrer" class="flex-1 bg-white hover:bg-gray-50 text-[#0F231C] border border-gray-300/80 text-xs font-bold py-3 px-3 rounded-xl text-center shadow-sm flex items-center justify-center gap-1.5 min-h-[44px] active:scale-95 transition-transform">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+                Directions
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Google Maps Preview Card -->
+          <div class="bg-[#F4EFEA] rounded-3xl overflow-hidden border border-gray-200/80 h-72 sm:h-full min-h-[280px] relative flex items-center justify-center text-center p-6">
+            <div class="absolute inset-0 bg-cover bg-center opacity-80" style="background-image: url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=800&q=80');"></div>
+            <div class="relative z-10 bg-black/80 backdrop-blur-sm p-6 rounded-2xl border border-[#C5A059]/40 text-white max-w-sm space-y-3 shadow-xl">
+              <h4 class="font-serif-editorial text-2xl font-bold">Thrissur Showroom Concept</h4>
+              <p class="text-xs text-gray-300">Opposite Town Hall, M.G. Road, Thrissur, Kerala</p>
+              <a href="https://maps.google.com/?q=Thrissur+Kerala" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#C5A059] text-black text-xs font-bold px-5 py-3 rounded-xl min-h-[48px] active:scale-95 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                Open Google Maps
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="bg-[#0A1A14] text-white pt-12 pb-8 border-t border-emerald-900/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        
+        <!-- Brand & Tagline -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-full bg-[#C5A059] text-black font-serif-editorial text-lg font-bold flex items-center justify-center">A</div>
+            <span class="font-serif-editorial text-xl font-bold tracking-wide">AURELIA GOLD & DIAMONDS</span>
+          </div>
+          <p class="text-xs text-gray-300 leading-relaxed max-w-sm font-light italic">
+            Preserving Kerala’s gold heritage with purity, trust, and timeless elegance.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div>
+          <h4 class="font-serif-editorial text-gold-champagne font-bold text-sm uppercase tracking-wider mb-3">Portfolio Sections</h4>
+          <ul class="space-y-2 text-xs text-gray-300 font-light">
+            <li><a href="#hero" class="hover:text-white transition-colors">Home / Hero</a></li>
+            <li><a href="#gold-rate" class="hover:text-white transition-colors">Gold Rate UI Component</a></li>
+            <li><a href="#collections" class="hover:text-white transition-colors">Categories Showcase</a></li>
+            <li><a href="#featured" class="hover:text-white transition-colors">Product Catalogue</a></li>
+            <li><a href="#about" class="hover:text-white transition-colors">Brand Story</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Showroom Location</a></li>
+          </ul>
+        </div>
+
+        <!-- Portfolio Concept Disclaimer -->
+        <div class="space-y-3">
+          <h4 class="font-serif-editorial text-gold-champagne font-bold text-sm uppercase tracking-wider">Concept Project Notice</h4>
+          <p class="text-xs text-gray-300 font-light leading-relaxed">
+            This website is a web design portfolio project created for demonstration purposes. All business details, prices, and sample items are fictional design concept content.
+          </p>
+          <div class="pt-2 flex items-center gap-2">
+            <span class="inline-block bg-[#16352B] border border-[#C5A059]/40 text-gold-champagne text-[10px] font-bold px-3 py-1 rounded">
+              WEB DESIGN PORTFOLIO SHOWCASE
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Notice -->
+      <div class="pt-6 border-t border-emerald-950 text-center text-xs text-gray-400 font-light space-y-1">
+        <p>© 2026 Aurelia Gold & Diamonds — Fictional Brand & Web Design Portfolio Project.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAILS OVERLAY MODAL -->
+  <div id="product-detail-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4 transition-opacity duration-200" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+    <div class="bg-[#FAF8F5] rounded-3xl max-w-2xl w-full p-5 sm:p-8 relative border border-[#C5A059]/40 shadow-2xl space-y-5 max-h-[90vh] overflow-y-auto transform transition-transform duration-200 scale-95" id="modal-container">
+      <button onclick="closeProductDetail()" aria-label="Close Product Details Modal" class="absolute top-4 right-4 text-gray-400 hover:text-black text-2xl font-bold min-w-[44px] min-h-[44px] flex items-center justify-center active:scale-95 transition-transform">&times;</button>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 sm:gap-6">
+        <div class="h-56 sm:h-80 rounded-2xl overflow-hidden bg-white border border-gray-200">
+          <img id="detail-img" src="" alt="Selected Product Detail Image" class="w-full h-full object-cover" loading="lazy"/>
+        </div>
+
+        <div class="space-y-3 sm:space-y-4 flex flex-col justify-between">
+          <div class="space-y-2">
+            <span id="detail-purity-badge" class="inline-block bg-emerald-luxury text-gold-champagne text-[10px] font-bold px-2.5 py-1 rounded uppercase">22K 916 BIS</span>
+            <h3 id="detail-title" class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0F231C]">Product Name</h3>
+            <p id="detail-cat" class="text-xs text-[#C5A059] font-bold uppercase tracking-wider">Category</p>
+            <p id="detail-metal" class="text-xs font-semibold text-gray-700">Available Metal: 22K 916 BIS Hallmarked Gold</p>
+            <p id="detail-desc" class="text-xs text-gray-600 font-light leading-relaxed pt-1">Short description goes here...</p>
+            <div class="bg-white p-3 rounded-xl border border-gray-200 text-xs text-gray-700">
+              <span class="font-semibold text-[#0F231C]">Weight / Options:</span>
+              <p id="detail-options" class="text-gray-500 font-light mt-0.5">Available options...</p>
+            </div>
+          </div>
+
+          <div class="space-y-2 pt-2">
+            <a id="detail-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="w-full bg-[#25D366] hover:bg-[#1ebd59] text-white text-xs font-bold py-3 rounded-xl text-center flex items-center justify-center gap-2 shadow-sm min-h-[48px] active:scale-95 transition-transform">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              Enquire on WhatsApp (Demo)
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SHOP OWNER MANUAL RATE UPDATE MODAL -->
+  <div id="owner-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="owner-modal-heading">
+    <div class="bg-[#FAF8F5] rounded-3xl max-w-md w-full p-6 sm:p-8 relative border border-[#C5A059]/40 shadow-2xl space-y-4">
+      <button onclick="closeOwnerPanel()" aria-label="Close Admin Modal" class="absolute top-4 right-4 text-gray-400 hover:text-black text-xl font-bold min-w-[44px] min-h-[44px] flex items-center justify-center active:scale-95 transition-transform">&times;</button>
+      
+      <div class="space-y-1">
+        <span class="inline-block bg-emerald-luxury text-gold-champagne text-[10px] font-bold px-2 py-0.5 rounded uppercase">Portfolio UI Control</span>
+        <h3 id="owner-modal-heading" class="font-serif-editorial text-2xl font-bold text-[#0F231C]">Test Gold Rate Component</h3>
+        <p class="text-xs text-gray-500">Manually update 22K and 24K demo rate numbers to test UI count-up animations.</p>
+      </div>
+
+      <form id="owner-rate-form" onsubmit="handleOwnerPublish(event)" class="space-y-4 pt-2">
+        <div>
+          <label for="input-22k" class="block text-xs font-semibold text-gray-700 mb-1">Demo 22K Gold Rate per gram (₹)</label>
+          <input type="number" id="input-22k" required value="6850" class="w-full bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-gray-900 focus:ring-2 focus:ring-[#C5A059] focus:outline-none min-h-[44px]"/>
+        </div>
+
+        <div>
+          <label for="input-24k" class="block text-xs font-semibold text-gray-700 mb-1">Demo 24K Gold Rate per gram (₹)</label>
+          <input type="number" id="input-24k" required value="7470" class="w-full bg-white border border-gray-300 rounded-xl px-4 py-2.5 text-sm font-semibold text-gray-900 focus:ring-2 focus:ring-[#C5A059] focus:outline-none min-h-[44px]"/>
+        </div>
+
+        <button type="submit" class="w-full bg-emerald-luxury hover:bg-[#18362B] text-gold-champagne border border-[#C5A059] font-bold text-sm py-3 rounded-xl shadow-md transition-all min-h-[48px] active:scale-95">
+          Update Demo Display
+        </button>
+      </form>
+
+      <div id="owner-success-msg" class="hidden bg-emerald-100 border border-emerald-400 text-emerald-800 text-xs px-3 py-2 rounded-xl text-center">
+        Demo UI rate updated!
+      </div>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT FOR INTERACTION & UI ANIMATIONS -->
+  <script>
+    // Mobile Drawer Navigation Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    function toggleMobileMenu() {
+      const isHidden = menu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', !isHidden);
+    }
+    menuBtn.addEventListener('click', toggleMobileMenu);
+
+    // Scroll Reveal Observer
+    document.addEventListener('DOMContentLoaded', () => {
+      const reveals = document.querySelectorAll('.scroll-reveal');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      reveals.forEach(el => observer.observe(el));
+      
+      // Initialize Numerical Count-Up for Gold Rate Component
+      triggerRateCountUp(6850, 7470);
+    });
+
+    // Gold Rate Count-Up Animation
+    function triggerRateCountUp(target22, target24) {
+      animateValue('rate-22k-val', 0, target22, 600);
+      animateValue('rate-24k-val', 0, target24, 600);
+    }
+
+    function animateValue(id, start, end, duration) {
+      const obj = document.getElementById(id);
+      if (!obj) return;
+      let startTimestamp = null;
+      const step = (timestamp) => {
+        if (!startTimestamp) startTimestamp = timestamp;
+        const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+        const current = Math.floor(progress * (end - start) + start);
+        obj.innerText = '₹' + current.toLocaleString('en-IN');
+        if (progress < 1) {
+          window.requestAnimationFrame(step);
+        }
+      };
+      window.requestAnimationFrame(step);
+    }
+
+    // Category Filter Function
+    function filterCategory(cat) {
+      const buttons = document.querySelectorAll('.cat-pill-btn');
+      buttons.forEach(btn => {
+        if (btn.getAttribute('data-cat') === cat) {
+          btn.className = 'cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-emerald-luxury text-gold-champagne border border-[#C5A059]/40 shadow-sm transition-all whitespace-nowrap min-h-[44px] active:scale-95';
+        } else {
+          btn.className = 'cat-pill-btn snap-start px-5 py-2.5 rounded-full text-xs font-semibold bg-white text-gray-700 hover:bg-gray-50 border border-gray-200 transition-all whitespace-nowrap min-h-[44px] active:scale-95';
+        }
+      });
+
+      const cards = document.querySelectorAll('.product-item-card');
+      cards.forEach(card => {
+        const itemCats = card.getAttribute('data-category');
+        if (cat === 'all' || itemCats.includes(cat)) {
+          card.style.display = 'flex';
+          card.classList.add('revealed');
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    // Product Detail Modal & Automated WhatsApp Pre-fill
+    const detailModal = document.getElementById('product-detail-modal');
+    const modalContainer = document.getElementById('modal-container');
+    function openProductDetail(title, category, metal, desc, options, imgSrc) {
+      document.getElementById('detail-title').innerText = title;
+      document.getElementById('detail-cat').innerText = category;
+      document.getElementById('detail-metal').innerText = 'Available Metal: ' + metal;
+      document.getElementById('detail-desc').innerText = desc;
+      document.getElementById('detail-options').innerText = options;
+      document.getElementById('detail-img').src = imgSrc;
+
+      const waMsg = `Hi, I'm exploring the Aurelia Jewellery Portfolio Concept. Could you provide details for ${title}?`;
+      document.getElementById('detail-wa-btn').href = `https://wa.me/919876543210?text=${encodeURIComponent(waMsg)}`;
+
+      detailModal.classList.remove('hidden');
+      detailModal.classList.add('flex');
+      setTimeout(() => {
+        modalContainer.classList.remove('scale-95');
+        modalContainer.classList.add('scale-100');
+      }, 20);
+    }
+
+    function closeProductDetail() {
+      modalContainer.classList.remove('scale-100');
+      modalContainer.classList.add('scale-95');
+      setTimeout(() => {
+        detailModal.classList.add('hidden');
+        detailModal.classList.remove('flex');
+      }, 150);
+    }
+
+    // Owner Rate Panel Modal Controls & Demo UI Sync
+    const ownerModal = document.getElementById('owner-modal');
+    function openOwnerPanel() {
+      ownerModal.classList.remove('hidden');
+      ownerModal.classList.add('flex');
+    }
+    function closeOwnerPanel() {
+      ownerModal.classList.add('hidden');
+      ownerModal.classList.remove('flex');
+    }
+
+    function handleOwnerPublish(e) {
+      e.preventDefault();
+      const val22 = parseInt(document.getElementById('input-22k').value);
+      const val24 = parseInt(document.getElementById('input-24k').value);
+
+      triggerRateCountUp(val22, val24);
+      document.getElementById('hero-rate-ticker').innerText = '₹' + val22.toLocaleString('en-IN') + '/g (22K)';
+      document.getElementById('feed-status-text').innerText = "DEMO DATA • UPDATED TODAY";
+
+      const now = new Date();
+      const hours = now.getHours() % 12 || 12;
+      const minutes = now.getMinutes().toString().padStart(2, '0');
+      const ampm = now.getHours() >= 12 ? 'PM' : 'AM';
+      document.getElementById('display-timestamp').innerText = `Last updated today at ${hours}:${minutes} ${ampm} IST`;
+
+      const msg = document.getElementById('owner-success-msg');
+      msg.classList.remove('hidden');
+      setTimeout(() => {
+        msg.classList.add('hidden');
+        closeOwnerPanel();
+      }, 1200);
+    }
+  </script>
+
+</body>
+</html>
